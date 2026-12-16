@@ -1,50 +1,20 @@
-# Welcome to your Expo app 👋
+# Inventory Manager (mobile)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Expo app for the inventory API. Three tabs:
 
-## Get started
+- **Home** lists items. Tap one to edit it, or use the trash icon to delete it.
+- **Summary** shows counts, category totals, and items at quantity 0.
+- **Add** creates an item.
 
-1. Install dependencies
+Setup for the API and the rest of the project is in the [repository README](../README.md).
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-    npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Run
 
 ```bash
-npm run reset-project
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+The screens call `https://inventory-system-gg85.onrender.com`. That URL is written in the screen files; the app does not read an environment variable, and it does not need a local backend.
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+From the Expo CLI, open a development build, an Android emulator, an iOS simulator, or Expo Go. `npm run android` and `npm run ios` start those targets. `npm run web` needs `react-native-web`, which is not installed yet.
